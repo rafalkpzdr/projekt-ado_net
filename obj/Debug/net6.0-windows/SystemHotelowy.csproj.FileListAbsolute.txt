@@ -1,0 +1,66 @@
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.exe
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.deps.json
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.runtimeconfig.json
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.pdb
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.csproj.AssemblyReference.cache
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.AssemblyInfoInputs.cache
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.AssemblyInfo.cs
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.csproj.CoreCompileInputs.cache
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHo.26625ABD.Up2Date
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\refint\SystemHotelowy.dll
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.pdb
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.genruntimeconfig.cache
+C:\Users\kunko\Downloads\files (1)\projektado_v2\pliki1 — kopia\obj\Debug\net6.0-windows\ref\SystemHotelowy.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.exe
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.deps.json
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.runtimeconfig.json
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\SystemHotelowy.pdb
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.csproj.AssemblyReference.cache
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.AssemblyInfoInputs.cache
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.AssemblyInfo.cs
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.csproj.CoreCompileInputs.cache
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHo.26625ABD.Up2Date
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\refint\SystemHotelowy.dll
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.pdb
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\SystemHotelowy.genruntimeconfig.cache
+C:\Users\kunko\Desktop\pliki1 — kopia\obj\Debug\net6.0-windows\ref\SystemHotelowy.dll
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\SystemHotelowy.exe
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\SystemHotelowy.deps.json
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\SystemHotelowy.runtimeconfig.json
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\SystemHotelowy.dll
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\SystemHotelowy.pdb
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\kunko\Desktop\faktyczny projekt\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.csproj.AssemblyReference.cache
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.AssemblyInfoInputs.cache
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.AssemblyInfo.cs
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.csproj.CoreCompileInputs.cache
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHo.26625ABD.Up2Date
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.dll
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\refint\SystemHotelowy.dll
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.pdb
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\SystemHotelowy.genruntimeconfig.cache
+C:\Users\kunko\Desktop\faktyczny projekt\obj\Debug\net6.0-windows\ref\SystemHotelowy.dll

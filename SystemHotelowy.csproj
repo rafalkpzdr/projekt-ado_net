@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <StartupObject>SystemHotelowy.Program</StartupObject>
+    <AssemblyName>SystemHotelowy</AssemblyName>
+    <RootNamespace>SystemHotelowy</RootNamespace>
+    <ApplicationIcon />
+  </PropertyGroup>
+
+  <!-- Dla .NET Framework 4.8 zakomentuj linie powyżej i użyj poniższych: -->
+  <!--
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <StartupObject>SystemHotelowy.Program</StartupObject>
+  </PropertyGroup>
+  -->
+
+  <ItemGroup>
+    <!-- System.Data.SqlClient dla .NET 6+ (nie potrzebne dla .NET Framework 4.8) -->
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+</Project>
